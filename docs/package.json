@@ -30,7 +30,7 @@
     "@types/react-dom": "^19.3.0",
     "github-slugger": "^2.0.0",
     "next-validate-link": "latest",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "postcss": "^8.5.32",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
