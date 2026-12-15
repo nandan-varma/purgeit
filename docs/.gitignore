@@ -6,7 +6,7 @@
 
 # test & build
 /coverage
-/.next/
+.next/
 /out/
 /build
 *.tsbuildinfo
