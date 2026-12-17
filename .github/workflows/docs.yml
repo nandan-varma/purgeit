@@ -34,5 +34,6 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run check:links
-      # Type-checks and builds every page, Markdown route, OG image and the search index.
+      - run: npm run types:check
+      # Prerenders the docs pages and bundles the Worker (routes, OG image handler, search).
       - run: npm run build
