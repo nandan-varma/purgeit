@@ -1,12 +1,5 @@
-import { createMDX } from 'fumadocs-mdx/next';
-
-const withMDX = createMDX();
-
-/** @type {import('next').NextConfig} */
 const config = {
   reactStrictMode: true,
-  // The repository root has its own lockfile; this app is self-contained.
-  turbopack: { root: import.meta.dirname },
   // Every docs page is also served as Markdown (for people, tools and agents).
   async rewrites() {
     return [
@@ -16,4 +9,4 @@ const config = {
   },
 };
 
-export default withMDX(config);
+export default config;
