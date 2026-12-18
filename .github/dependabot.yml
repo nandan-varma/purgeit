@@ -27,3 +27,12 @@ updates:
       docs-npm-minor-patch:
         patterns: ['*']
         update-types: ['minor', 'patch']
+    ignore:
+      # Keep the Fumadocs packages on one major; fumadocs-ui is an npm alias
+      # Dependabot cannot bump in lockstep, and fumadocs-mdx 16 changes its CLI.
+      - dependency-name: 'fumadocs-core'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'fumadocs-mdx'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'fumadocs-ui'
+        update-types: ['version-update:semver-major']
