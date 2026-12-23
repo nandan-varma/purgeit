@@ -4,7 +4,7 @@ export const appName = 'purgeit';
 export const siteUrl = 'https://purgeit.nandan.fyi';
 export const tagline = 'Reclaim disk space from every project — safely.';
 export const siteDescription =
-  'Find and safely delete regenerable build artifacts — node_modules, target, dist, Pods and more — across all your projects. Fast scanning, strict safety checks, an interactive UI, a scriptable CLI and a typed library.';
+  'Find and safely delete regenerable build artifacts — node_modules, target, dist, Pods and more — across all your projects.';
 
 export const docsRoute = '/docs';
 export const docsImageRoute = '/og/docs';

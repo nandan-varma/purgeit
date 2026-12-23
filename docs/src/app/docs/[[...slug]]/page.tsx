@@ -11,7 +11,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import { getMDXComponents } from '@/components/mdx';
-import { getPageImageUrl, gitConfig, repoUrl } from '@/lib/shared';
+import { appName, getPageImageUrl, gitConfig, repoUrl } from '@/lib/shared';
 import { source } from '@/lib/source';
 
 export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
@@ -49,10 +49,25 @@ export async function generateMetadata(props: PageProps<'/docs/[[...slug]]'>): P
   const page = source.getPage(slug);
   if (!page) notFound();
 
+  const image = getPageImageUrl(page).url;
+
   return {
     title: page.data.title,
     description: page.data.description,
     alternates: { canonical: page.url, types: { 'text/markdown': `${page.url}.md` } },
-    openGraph: { images: getPageImageUrl(page).url },
+    openGraph: {
+      type: 'article',
+      siteName: appName,
+      url: page.url,
+      title: `${page.data.title} · ${appName}`,
+      description: page.data.description,
+      images: [image],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${page.data.title} · ${appName}`,
+      description: page.data.description,
+      images: [image],
+    },
   };
 }

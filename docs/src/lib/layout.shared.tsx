@@ -22,6 +22,7 @@ export function baseOptions(): BaseLayoutProps {
     links: [
       { text: 'Documentation', url: '/docs/guides/getting-started', active: 'nested-url' },
       { text: 'npm', url: npmUrl, external: true },
+      { text: 'by Nandan Varma', url: 'https://www.nandan.fyi/projects/purgeit', external: true },
     ],
   };
 }
